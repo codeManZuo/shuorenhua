@@ -1,0 +1,4 @@
+interface:
+  display_name: "说人话"
+  short_description: "根据场景选择表达方式，让中文回答自然清楚、准确易懂，避免生造术语和 AI 腔"
+  default_prompt: "使用 $shuorenhua，根据当前对话场景自然、清楚地回答我的问题。"
